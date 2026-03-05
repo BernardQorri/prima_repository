@@ -1,5 +1,7 @@
 window.alert("Ciao");
 
+let container = document.getElementById("container");
+
 const monumentiFirenze = [
   {
     nome: "Duomo di Firenze (Cattedrale di Santa Maria del Fiore)",
@@ -28,4 +30,22 @@ const monumentiFirenze = [
   }
 ];
 
+for(let i = 0; i < monumentiFirenze.length; i++){
+   let div = document.createElement("div");
+
+   let testo1 = document.createElement("h1");
+   let testo2 = document.createElement("h2");
+   let testo3 = document.createElement("h3");
+
+   testo1.textContent = monumentiFirenze[i].nome;
+   testo2.textContent = monumentiFirenze[i].latitudine;
+   testo3.textContent = monumentiFirenze[i].longitudine;
+
+   div.appendChild(testo1);
+   div.appendChild(testo2);
+   div.appendChild(testo3);
+
+   div.classList.add("styleDiv");
+   container.appendChild(div);
+}
 console.log(monumentiFirenze);
